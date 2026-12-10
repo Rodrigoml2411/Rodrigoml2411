@@ -6,7 +6,7 @@
 <br>
 
 ### 🚀 Sobre mí
-- 🎂 **Edad:** 21 años.
+- 🎂 **Edad:** 22 años.
 - 🎓 **Estudios:** Actualmente cursando mis estudios en la **UNVIME** (Universidad Nacional de Villa Mercedes).
 - 🎯 **Enfoque:** Construyendo bases sólidas tanto en el desarrollo backend como en experiencias web frontend modernas.
 - 🧠 **Filas de aprendizaje:** Siempre explorando nuevas formas de optimizar código, estructurar bases de datos y crear aplicaciones escalables.
